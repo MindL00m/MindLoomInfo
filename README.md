@@ -6,7 +6,7 @@ Public website for MindLoom, the AI organisation brain.
 
 | File | Page |
 |---|---|
-| `index.html` | Home: the problem, the solution, the agents, teams, why now |
+| `index.html` | Home (V10): a single self-contained page with inline CSS, JS and the interactive workspace demo. It does not use `assets/` |
 | `how-it-works.html` | Loombot, the four agents (Weaver, Keeper, Lens, Shuttle), MindLoom Capture, how a question flows |
 | `industries.html` | Industries overview with a card for each sector (detailed pages coming soon) |
 | `who-its-for.html` | Before and after for each role, industries we serve |
